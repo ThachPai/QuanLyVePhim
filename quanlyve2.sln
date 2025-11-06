@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "quanlyve2", "quanlyve2\quanlyve2.csproj", "{A1114BF8-27CF-4958-B6AD-09C7422C285A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1114BF8-27CF-4958-B6AD-09C7422C285A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1114BF8-27CF-4958-B6AD-09C7422C285A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1114BF8-27CF-4958-B6AD-09C7422C285A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1114BF8-27CF-4958-B6AD-09C7422C285A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {30AE8D3C-3CC4-4E7A-B8EF-075B24DC1EEB}
+	EndGlobalSection
+EndGlobal
