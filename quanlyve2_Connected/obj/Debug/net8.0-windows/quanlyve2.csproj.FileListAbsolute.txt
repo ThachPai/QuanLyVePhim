@@ -1,0 +1,64 @@
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\bin\Debug\net8.0-windows\quanlyve2.exe
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\bin\Debug\net8.0-windows\quanlyve2.deps.json
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\bin\Debug\net8.0-windows\quanlyve2.runtimeconfig.json
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\bin\Debug\net8.0-windows\quanlyve2.dll
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\bin\Debug\net8.0-windows\quanlyve2.pdb
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.Properties.Resources.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.csproj.GenerateResource.cache
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.AssemblyInfoInputs.cache
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.AssemblyInfo.cs
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.csproj.CoreCompileInputs.cache
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.dll
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\refint\quanlyve2.dll
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.pdb
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.genruntimeconfig.cache
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\ref\quanlyve2.dll
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.DangKy.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.DangNhap.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.MainChinh.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.QuenMatKhau.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.QuanTriVien.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.QuanLy.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVe1.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVePhim.NutDatVe2.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVePhim.NutDatVe3.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVePhim.NutDatVe4.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVePhim.NutDatVe5.resources
+C:\Users\Thach Le\source\repos\quanlyve2\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVePhim.NutDatVe6.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\bin\Debug\net8.0-windows\quanlyve2.exe
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\bin\Debug\net8.0-windows\quanlyve2.deps.json
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\bin\Debug\net8.0-windows\quanlyve2.runtimeconfig.json
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\bin\Debug\net8.0-windows\quanlyve2.dll
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\bin\Debug\net8.0-windows\quanlyve2.pdb
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.QuanLy.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.MainChinh.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVe1.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVePhim.NutDatVe2.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVePhim.NutDatVe3.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVePhim.NutDatVe4.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVePhim.NutDatVe5.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.NutDatVePhim.NutDatVe6.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.DangKy.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.DangNhap.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.PhanDangNhapDangKy.DatLaiMatKhau.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.QuanTriVien.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.QuenMatKhau.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.Properties.Resources.resources
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.csproj.GenerateResource.cache
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.AssemblyInfo.cs
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.sourcelink.json
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.csproj.Up2Date
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.dll
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\refint\quanlyve2.dll
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.pdb
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\quanlyve2.genruntimeconfig.cache
+C:\Users\admin\Desktop\NT106\DoAn_01\QuanLyVePhim\quanlyve2\obj\Debug\net8.0-windows\ref\quanlyve2.dll

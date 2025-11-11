@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "jNqGTMVhxBI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\quanlyve2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\admin\\.nuget\\packages\\system.io.pipelines\\9.0.10\\system.io.pipelines.9.0.10.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\system.text.encodings.web\\9.0.10\\system.text.encodings.web.9.0.10.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\system.text.json\\9.0.10\\system.text.json.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}

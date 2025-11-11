@@ -1,0 +1,298 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\phandangnhapdangky\\quenmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\phandangnhapdangky\\quenmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\phandangnhapdangky\\quenmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\phandangnhapdangky\\quenmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\phandangnhapdangky\\dangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\phandangnhapdangky\\dangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\authmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\authmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\phandangnhapdangky\\quenmatkhau.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\phandangnhapdangky\\quenmatkhau.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\mainchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\mainchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\mainchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\mainchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\globaltoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\globaltoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\phandangnhapdangky\\dangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\phandangnhapdangky\\dangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\phandangnhapdangky\\dangky.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\phandangnhapdangky\\dangky.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\phandangnhapdangky\\datlaimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\phandangnhapdangky\\datlaimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\phandangnhapdangky\\datlaimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\phandangnhapdangky\\datlaimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|c:\\users\\admin\\desktop\\nt106\\doan_01\\quanlyvephim\\quanlyve2\\phandangnhapdangky\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\phandangnhapdangky\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\phandangnhapdangky\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1114BF8-27CF-4958-B6AD-09C7422C285A}|quanlyve2\\quanlyve2.csproj|solutionrelative:quanlyve2\\phandangnhapdangky\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 162,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuenMatKhau.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.Designer.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.Designer.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.Designer.cs",
+              "RelativeToolTip": "quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:20:55.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainChinh.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\MainChinh.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\MainChinh.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\MainChinh.cs",
+              "RelativeToolTip": "quanlyve2\\MainChinh.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswD4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:09:08.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainChinh.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\MainChinh.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\MainChinh.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\MainChinh.cs [Design]",
+              "RelativeToolTip": "quanlyve2\\MainChinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:07:23.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\Program.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\Program.cs",
+              "RelativeToolTip": "quanlyve2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:07:20.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuenMatKhau.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.cs",
+              "RelativeToolTip": "quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:30:51.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DangNhap.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\PhanDangNhapDangKy\\DangNhap.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DangNhap.cs",
+              "RelativeToolTip": "quanlyve2\\PhanDangNhapDangKy\\DangNhap.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAqwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:30:31.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DangKy.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DangKy.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\PhanDangNhapDangKy\\DangKy.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DangKy.cs",
+              "RelativeToolTip": "quanlyve2\\PhanDangNhapDangKy\\DangKy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:28:43.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DatLaiMatKhau.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DatLaiMatKhau.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\PhanDangNhapDangKy\\DatLaiMatKhau.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DatLaiMatKhau.cs",
+              "RelativeToolTip": "quanlyve2\\PhanDangNhapDangKy\\DatLaiMatKhau.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:26:43.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DatLaiMatKhau.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DatLaiMatKhau.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\PhanDangNhapDangKy\\DatLaiMatKhau.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DatLaiMatKhau.cs [Design]",
+              "RelativeToolTip": "quanlyve2\\PhanDangNhapDangKy\\DatLaiMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:24:44.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GlobalToken.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\GlobalToken.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\GlobalToken.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\GlobalToken.cs",
+              "RelativeToolTip": "quanlyve2\\GlobalToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:22:15.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\LoginResponse.cs",
+              "RelativeToolTip": "quanlyve2\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:21:51.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthModels.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\AuthModels.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\AuthModels.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\AuthModels.cs",
+              "RelativeToolTip": "quanlyve2\\AuthModels.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:20:52.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\ApiClient.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\ApiClient.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\ApiClient.cs",
+              "RelativeToolTip": "quanlyve2\\ApiClient.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:16:59.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuenMatKhau.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.cs [Design]",
+              "RelativeToolTip": "quanlyve2\\PhanDangNhapDangKy\\QuenMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:16:09.863Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DangNhap.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\PhanDangNhapDangKy\\DangNhap.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DangNhap.cs [Design]",
+              "RelativeToolTip": "quanlyve2\\PhanDangNhapDangKy\\DangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:16:00.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DangKy.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DangKy.Designer.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\PhanDangNhapDangKy\\DangKy.Designer.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DangKy.Designer.cs",
+              "RelativeToolTip": "quanlyve2\\PhanDangNhapDangKy\\DangKy.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:15:53.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DangKy.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DangKy.cs",
+              "RelativeDocumentMoniker": "quanlyve2\\PhanDangNhapDangKy\\DangKy.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn_01\\QuanLyVePhim\\quanlyve2\\PhanDangNhapDangKy\\DangKy.cs [Design]",
+              "RelativeToolTip": "quanlyve2\\PhanDangNhapDangKy\\DangKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:15:26.409Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
