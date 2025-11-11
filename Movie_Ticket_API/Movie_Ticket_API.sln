@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Movie_Ticket_API", "Movie_Ticket_API\Movie_Ticket_API.csproj", "{EDC5AFF6-60D1-4170-8F37-A481094329DD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EDC5AFF6-60D1-4170-8F37-A481094329DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDC5AFF6-60D1-4170-8F37-A481094329DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDC5AFF6-60D1-4170-8F37-A481094329DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDC5AFF6-60D1-4170-8F37-A481094329DD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A8FE46C-ABB0-45FE-B88B-5582CF37A309}
+	EndGlobalSection
+EndGlobal
