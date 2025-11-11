@@ -7,6 +7,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Data.SQLite;
+using System.IO;
 
 namespace quanlyve2
 {
@@ -44,8 +46,19 @@ namespace quanlyve2
                 return;
             }
 
-            // --- PHẦN XỬ LÝ LOGIC ĐĂNG KÝ SẼ Ở ĐÂY ---
-            // (Ví dụ: lưu thông tin người dùng mới vào database)
+            try
+            {
+                QuanlyDatabase.AddUser(hoTen, email, username, password);
+                MessageBox.Show("Đăng ký tài khoản thành công!", "Thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                this.Close();
+            }
+            catch (SQLiteException ex)
+            {
+                if (ex.Message.Contains("UNIQUE"))
+                    MessageBox.Show("Tên người dùng đã tồn tại!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                else
+                    MessageBox.Show("Lỗi cơ sở dữ liệu: " + ex.Message);
+            }
 
             // 3. Thông báo thành công và đóng form
             MessageBox.Show("Đăng ký tài khoản thành công!", "Thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);

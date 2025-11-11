@@ -447,24 +447,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\admin\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\A\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\admin\\Desktop\\NT106\\DoAn\\Movie_Ticket_API\\Movie_Ticket_API\\Movie_Ticket_API.csproj",
+      "projectUniqueName": "D:\\Github Project\\QuanLyVePhim-movie_backend\\QuanLyVePhim-movie_backend\\Movie_Ticket_API\\Movie_Ticket_API\\Movie_Ticket_API.csproj",
       "projectName": "Movie_Ticket_API",
-      "projectPath": "C:\\Users\\admin\\Desktop\\NT106\\DoAn\\Movie_Ticket_API\\Movie_Ticket_API\\Movie_Ticket_API.csproj",
-      "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\admin\\Desktop\\NT106\\DoAn\\Movie_Ticket_API\\Movie_Ticket_API\\obj\\",
+      "projectPath": "D:\\Github Project\\QuanLyVePhim-movie_backend\\QuanLyVePhim-movie_backend\\Movie_Ticket_API\\Movie_Ticket_API\\Movie_Ticket_API.csproj",
+      "packagesPath": "C:\\Users\\A\\.nuget\\packages\\",
+      "outputPath": "D:\\Github Project\\QuanLyVePhim-movie_backend\\QuanLyVePhim-movie_backend\\Movie_Ticket_API\\Movie_Ticket_API\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\A\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -520,7 +515,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

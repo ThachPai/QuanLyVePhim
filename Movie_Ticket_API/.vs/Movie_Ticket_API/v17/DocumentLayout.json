@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\admin\\Desktop\\NT106\\DoAn\\Movie_Ticket_API\\",
+  "WorkspaceRootPath": "D:\\Github Project\\QuanLyVePhim-movie_backend\\QuanLyVePhim-movie_backend\\Movie_Ticket_API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EDC5AFF6-60D1-4170-8F37-A481094329DD}|Movie_Ticket_API\\Movie_Ticket_API.csproj|c:\\users\\admin\\desktop\\nt106\\doan\\movie_ticket_api\\movie_ticket_api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EDC5AFF6-60D1-4170-8F37-A481094329DD}|Movie_Ticket_API\\Movie_Ticket_API.csproj|d:\\github project\\quanlyvephim-movie_backend\\quanlyvephim-movie_backend\\movie_ticket_api\\movie_ticket_api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EDC5AFF6-60D1-4170-8F37-A481094329DD}|Movie_Ticket_API\\Movie_Ticket_API.csproj|solutionrelative:movie_ticket_api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -20,18 +20,14 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\NT106\\DoAn\\Movie_Ticket_API\\Movie_Ticket_API\\Controllers\\WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Github Project\\QuanLyVePhim-movie_backend\\QuanLyVePhim-movie_backend\\Movie_Ticket_API\\Movie_Ticket_API\\Controllers\\WeatherForecastController.cs",
               "RelativeDocumentMoniker": "Movie_Ticket_API\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\NT106\\DoAn\\Movie_Ticket_API\\Movie_Ticket_API\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Github Project\\QuanLyVePhim-movie_backend\\QuanLyVePhim-movie_backend\\Movie_Ticket_API\\Movie_Ticket_API\\Controllers\\WeatherForecastController.cs",
               "RelativeToolTip": "Movie_Ticket_API\\Controllers\\WeatherForecastController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-12T04:24:19.213Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
             }
           ]
         }

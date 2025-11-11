@@ -1,4 +1,9 @@
+Ôªøusing System.Data.SQLite;
+using System.IO;
+
+
 namespace quanlyve2
+
 {
     public partial class DangNhap : Form
     {
@@ -11,17 +16,14 @@ namespace quanlyve2
         {
             string username = txtUsername.Text;
             string password = txtPassword.Text;
+            if (QuanlyDatabase.CheckLogin(username, password)) {
+                MessageBox.Show("ƒêƒÉng nh·∫≠p th√†nh c√¥ng");
+            }
+            else
+            {
+                MessageBox.Show("ƒêƒÉng nh·∫≠p th·∫•t b·∫°i");
+            }
 
-            // --- PH?N X? L› LOGIC ??NG NH?P S? ? ?¬Y ---
-            // (VÌ d?: ki?m tra username v‡ password v?i database)
-
-            // ThÙng b·o t?m th?i
-            MessageBox.Show("Ch?c n?ng ??ng nh?p ?ang ???c ph·t tri?n!");
-
-            // N?u ??ng nh?p th‡nh cÙng, b?n cÛ th? m? form chÌnh (vÌ d?: FormMain)
-            // FormMain formChinh = new FormMain();
-            // formChinh.Show();
-            // this.Hide();
         }
 
         private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
@@ -29,14 +31,14 @@ namespace quanlyve2
             // ?n form ??ng nh?p hi?n t?i
             this.Hide();
 
-            // T?o v‡ hi?n th? Form2 (Form ??ng k˝)
+            // T?o v√† hi?n th? Form2 (Form ??ng k√Ω)
             DangKy formDangKy = new DangKy();
 
-            // ShowDialog s? gi? Form2 luÙn ? trÍn v‡ t?m d?ng Form1
-            // Khi Form2 ?Ûng, code bÍn d??i s? ti?p t?c ch?y
+            // ShowDialog s? gi? Form2 lu√¥n ? tr√™n v√† t?m d?ng Form1
+            // Khi Form2 ?√≥ng, code b√™n d??i s? ti?p t?c ch?y
             formDangKy.ShowDialog();
 
-            // Sau khi Form2 ?Ûng (d˘ l‡ ??ng k˝ hay nh?n "Quay l?i"),
+            // Sau khi Form2 ?√≥ng (d√π l√† ??ng k√Ω hay nh?n "Quay l?i"),
             // Hi?n th? l?i Form1
             this.Show();
         }

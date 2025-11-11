@@ -33,3 +33,38 @@ C:\Users\admin\Desktop\NT106\DoAn\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\ne
 C:\Users\admin\Desktop\NT106\DoAn\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.pdb
 C:\Users\admin\Desktop\NT106\DoAn\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.genruntimeconfig.cache
 C:\Users\admin\Desktop\NT106\DoAn\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\ref\Movie_Ticket_API.dll
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\appsettings.Development.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\appsettings.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\Movie_Ticket_API.staticwebassets.endpoints.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\Movie_Ticket_API.exe
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\Movie_Ticket_API.deps.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\Movie_Ticket_API.runtimeconfig.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\Movie_Ticket_API.dll
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\Movie_Ticket_API.pdb
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.csproj.AssemblyReference.cache
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.AssemblyInfoInputs.cache
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.AssemblyInfo.cs
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.csproj.CoreCompileInputs.cache
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.MvcApplicationPartsAssemblyInfo.cs
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.MvcApplicationPartsAssemblyInfo.cache
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\scopedcss\bundle\Movie_Ticket_API.styles.css
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\staticwebassets.build.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\staticwebassets.development.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ti.30BD2542.Up2Date
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.dll
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\refint\Movie_Ticket_API.dll
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.pdb
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\Movie_Ticket_API.genruntimeconfig.cache
+D:\Github Project\QuanLyVePhim-movie_backend\QuanLyVePhim-movie_backend\Movie_Ticket_API\Movie_Ticket_API\obj\Debug\net8.0\ref\Movie_Ticket_API.dll

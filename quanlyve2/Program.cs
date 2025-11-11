@@ -10,7 +10,10 @@ namespace quanlyve2
         {
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
             ApplicationConfiguration.Initialize();
+            QuanlyDatabase.InitializeDatabase(); // Create DB & table if not exist
             Application.Run(new DangNhap());
         }
     }
